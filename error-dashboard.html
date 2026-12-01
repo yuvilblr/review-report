@@ -139,33 +139,33 @@ footer code { background: rgba(255,255,255,0.1); padding: 1px 6px; border-radius
 <div><span class="label">Datadog Site</span><span class="value">datadoghq.com</span></div>
 </div>
 </div>
-<div style="text-align:right;font-size:12px;color:rgba(255,255,255,0.7);">Generated<br><strong style="color:white;font-size:14px;">2026-11-30 12:01:23 UTC</strong></div>
+<div style="text-align:right;font-size:12px;color:rgba(255,255,255,0.7);">Generated<br><strong style="color:white;font-size:14px;">2026-12-01 19:42:16 UTC</strong></div>
 </div>
 </header>
 
 <div class="tabs"><button class="tab-btn active" data-tab="backend">🖥️ Backend · logs &amp; APM</button><button class="tab-btn" data-tab="frontend">🌐 Frontend · RUM</button></div>
 <div id="tab-backend" class="tab-pane active">
 <div class="stats-grid">
-<div class="stat-card"><div class="stat-value">290</div><div class="stat-label">Total events</div></div>
-<div class="stat-card"><div class="stat-value">3</div><div class="stat-label">Distinct patterns</div></div>
-<div class="stat-card high"><div class="stat-value">0</div><div class="stat-label">High severity patterns</div></div>
-<div class="stat-card"><div class="stat-value">2</div><div class="stat-label">Pods affected</div></div>
+<div class="stat-card"><div class="stat-value">321</div><div class="stat-label">Total events</div></div>
+<div class="stat-card"><div class="stat-value">12</div><div class="stat-label">Distinct patterns</div></div>
+<div class="stat-card high"><div class="stat-value">1</div><div class="stat-label">High severity patterns</div></div>
+<div class="stat-card"><div class="stat-value">14</div><div class="stat-label">Pods affected</div></div>
 </div>
 <div class="sev-summary">
 <h3>Severity distribution (by event count)</h3>
 
         <div class="sev-bar">
-            <div class="sev-segment sev-high" style="flex:0" title="High: 0"></div>
-            <div class="sev-segment sev-medium" style="flex:290" title="Medium: 290">290</div>
-            <div class="sev-segment sev-low" style="flex:0" title="Low: 0"></div>
+            <div class="sev-segment sev-high" style="flex:7" title="High: 7"></div>
+            <div class="sev-segment sev-medium" style="flex:304" title="Medium: 304">304</div>
+            <div class="sev-segment sev-low" style="flex:10" title="Low: 10"></div>
         </div>
 <div class="sev-legend">
-<span><span class="sev-dot sev-high"></span>High: 0</span>
-<span><span class="sev-dot sev-medium"></span>Medium: 290</span>
-<span><span class="sev-dot sev-low"></span>Low: 0</span>
+<span><span class="sev-dot sev-high"></span>High: 7</span>
+<span><span class="sev-dot sev-medium"></span>Medium: 304</span>
+<span><span class="sev-dot sev-low"></span>Low: 10</span>
 </div>
 </div>
-<div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:10px;padding:12px 18px;margin-bottom:20px;font-size:14px;color:#334155;"><strong>Status of 3 pattern(s):</strong> 🔴 <strong>2</strong> ongoing · 🟠 <strong>1</strong> tapering <span style="color:#94a3b8;">· “settled” = not seen recently (heuristic, not confirmed resolved)</span></div>
+<div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:10px;padding:12px 18px;margin-bottom:20px;font-size:14px;color:#334155;"><strong>Status of 12 pattern(s):</strong> 🔴 <strong>1</strong> ongoing · ✅ <strong>11</strong> settled <span style="color:#94a3b8;">· “settled” = not seen recently (heuristic, not confirmed resolved)</span></div>
 
     
     <section class="slow-apis-section">
@@ -175,20 +175,52 @@ footer code { background: rgba(255,255,255,0.1); padding: 1px 6px; border-radius
                 <thead><tr><th>Endpoint</th><th class="num">Errors</th><th class="num">Total</th><th class="num">Rate</th><th>Codes</th><th>Status</th></tr></thead>
                 <tbody>
         <tr>
-            <td class="api-name"><a href="https://app.datadoghq.com/apm/traces?query=service%3Arqillp-lp%20env%3Aeu-learning-prod%20resource_name%3A%22POST%20/lp-api/api/v1/auth/app/tokens%22%20%40http.status_code%3A%5B400%20TO%20599%5D&amp;from_ts=1795953724346&amp;to_ts=1796040124346&amp;paused=true" target="_blank"><code>POST /lp-api/api/v1/auth/app/tokens</code></a></td>
-            <td class="num">2</td>
-            <td class="num">2</td>
-            <td class="num ">100%</td>
-            <td>400×2</td>
-            <td>🔴 Ongoing · last seen 6m ago · active 12h</td>
+            <td class="api-name"><a href="https://app.datadoghq.com/apm/traces?query=service%3Arqillp-lp%20env%3Aeu-learning-prod%20resource_name%3A%22POST%20/lp-api/api/v1/dispatch/auth%22%20%40http.status_code%3A%5B400%20TO%20599%5D&amp;from_ts=1796067775924&amp;to_ts=1796154175924&amp;paused=true" target="_blank"><code>POST /lp-api/api/v1/dispatch/auth</code></a></td>
+            <td class="num">7</td>
+            <td class="num">15</td>
+            <td class="num ">47%</td>
+            <td>500×7</td>
+            <td>✅ Settled · last seen 8h 58m ago · active 1h 46m</td>
         </tr>
         <tr>
-            <td class="api-name"><a href="https://app.datadoghq.com/apm/traces?query=service%3Arqillp-lp%20env%3Aeu-learning-prod%20resource_name%3A%22GET%22%20%40http.status_code%3A%5B400%20TO%20599%5D&amp;from_ts=1795953724346&amp;to_ts=1796040124346&amp;paused=true" target="_blank"><code>GET</code></a></td>
+            <td class="api-name"><a href="https://app.datadoghq.com/apm/traces?query=service%3Arqillp-lp%20env%3Aeu-learning-prod%20resource_name%3A%22GET%20/lp-api/api/v1/curriculum/courses%22%20%40http.status_code%3A%5B400%20TO%20599%5D&amp;from_ts=1796067775924&amp;to_ts=1796154175924&amp;paused=true" target="_blank"><code>GET /lp-api/api/v1/curriculum/courses</code></a></td>
             <td class="num">2</td>
+            <td class="num">21</td>
+            <td class="num ">10%</td>
+            <td>401×2</td>
+            <td>✅ Settled · last seen 8h 33m ago · active 3h 24m</td>
+        </tr>
+        <tr>
+            <td class="api-name"><a href="https://app.datadoghq.com/apm/traces?query=service%3Arqillp-lp%20env%3Aeu-learning-prod%20resource_name%3A%22GET%20/lp-api/api/v1/announcements%22%20%40http.status_code%3A%5B400%20TO%20599%5D&amp;from_ts=1796067775924&amp;to_ts=1796154175924&amp;paused=true" target="_blank"><code>GET /lp-api/api/v1/announcements</code></a></td>
             <td class="num">2</td>
-            <td class="num ">100%</td>
-            <td>404×2</td>
-            <td>🟠 Tapering · last seen 1h 21m ago · active 6h 18m</td>
+            <td class="num">20</td>
+            <td class="num ">10%</td>
+            <td>401×2</td>
+            <td>✅ Settled · last seen 8h 33m ago · active 3h 24m</td>
+        </tr>
+        <tr>
+            <td class="api-name"><a href="https://app.datadoghq.com/apm/traces?query=service%3Arqillp-lp%20env%3Aeu-learning-prod%20resource_name%3A%22POST%20/lp-api/api/v1/auth/app/tokens%22%20%40http.status_code%3A%5B400%20TO%20599%5D&amp;from_ts=1796067775924&amp;to_ts=1796154175924&amp;paused=true" target="_blank"><code>POST /lp-api/api/v1/auth/app/tokens</code></a></td>
+            <td class="num">1</td>
+            <td class="num">6</td>
+            <td class="num ">17%</td>
+            <td>400×1</td>
+            <td>✅ Settled · last seen 7h 47m ago</td>
+        </tr>
+        <tr>
+            <td class="api-name"><a href="https://app.datadoghq.com/apm/traces?query=service%3Arqillp-lp%20env%3Aeu-learning-prod%20resource_name%3A%22GET%20/lp-api/api/v1/curriculum/courses/%3AcourseId%22%20%40http.status_code%3A%5B400%20TO%20599%5D&amp;from_ts=1796067775924&amp;to_ts=1796154175924&amp;paused=true" target="_blank"><code>GET /lp-api/api/v1/curriculum/courses/:courseId</code></a></td>
+            <td class="num">1</td>
+            <td class="num">6</td>
+            <td class="num ">17%</td>
+            <td>401×1</td>
+            <td>✅ Settled · last seen 7h 19m ago</td>
+        </tr>
+        <tr>
+            <td class="api-name"><a href="https://app.datadoghq.com/apm/traces?query=service%3Arqillp-lp%20env%3Aeu-learning-prod%20resource_name%3A%22GET%20/v1/api/organizations/%3A%3F/languages%22%20%40http.status_code%3A%5B400%20TO%20599%5D&amp;from_ts=1796067775924&amp;to_ts=1796154175924&amp;paused=true" target="_blank"><code>GET /v1/api/organizations/:?/languages</code></a></td>
+            <td class="num">1</td>
+            <td class="num">7</td>
+            <td class="num ">14%</td>
+            <td>404×1</td>
+            <td>✅ Settled · last seen 8h 59m ago</td>
         </tr></tbody>
             </table>
         </div>
@@ -196,25 +228,86 @@ footer code { background: rgba(255,255,255,0.1); padding: 1px 6px; border-radius
 <div class="toc">
 <h3>Jump to category</h3>
 <div class="toc-links">
+        <a href="#cat-LaunchDarkly-Connectivity" class="toc-link">
+            <span class="toc-emoji">🌐</span>
+            <span class="toc-name">LaunchDarkly Connectivity</span>
+            <span class="toc-count">2</span>
+            
+        </a>
         <a href="#cat-AWS-WebSocket" class="toc-link">
             <span class="toc-emoji">🔌</span>
             <span class="toc-name">AWS WebSocket</span>
-            <span class="toc-count">286</span>
+            <span class="toc-count">276</span>
+            
+        </a>
+        <a href="#cat-Authentication" class="toc-link">
+            <span class="toc-emoji">🔐</span>
+            <span class="toc-name">Authentication</span>
+            <span class="toc-count">9</span>
+            
+        </a>
+        <a href="#cat-External-Service---Org-Data" class="toc-link">
+            <span class="toc-emoji">🏢</span>
+            <span class="toc-name">External Service / Org Data</span>
+            <span class="toc-count">2</span>
+            
+        </a>
+        <a href="#cat-Business-Logic" class="toc-link">
+            <span class="toc-emoji">⚙️</span>
+            <span class="toc-name">Business Logic</span>
+            <span class="toc-count">1</span>
+            
+        </a>
+        <a href="#cat-Application" class="toc-link">
+            <span class="toc-emoji">🧩</span>
+            <span class="toc-name">Application</span>
+            <span class="toc-count">7</span>
             
         </a>
         <a href="#cat-Other---Uncategorized" class="toc-link">
             <span class="toc-emoji">❓</span>
             <span class="toc-name">Other / Uncategorized</span>
-            <span class="toc-count">4</span>
-            
+            <span class="toc-count">24</span>
+            <span class="toc-high">1↑</span>
         </a></div>
 </div>
 
         <section class="category-section">
             <h2 class="category-title">
+                <span class="cat-emoji">🌐</span>
+                LaunchDarkly Connectivity
+                <span class="cat-stats">1 pattern • 2 events</span>
+            </h2>
+            <div class="cards-grid">
+            <div class="card sev-medium">
+                <div class="card-header">
+                    <div class="card-title-row">
+                        <span class="sev-badge sev-medium">MEDIUM</span>
+                        <span class="rec-badge rec-settled">✅ Settled</span>
+                        <h3 class="card-title">LaunchDarkly streaming I/O errors</h3>
+                    </div>
+                    <div class="card-count">2</div>
+                </div>
+                <div class="card-body">
+                    <div class="pattern-row"><span class="meta-label">Pattern:</span><code class="pattern">warn: [LaunchDarkly] Received I/O error (the request completed unexpectedly) for streaming request - will retry</code></div>
+                    <div class="timestamps">✅ <strong>Settled</strong> · last seen 4h 20m ago · active 14m <span style="color:#94a3b8;">(2026-12-01T15:07:04 → 2026-12-01T15:21:31 UTC)</span></div>
+                    <div class="pods-row"><span class="meta-label">Pods:</span><span class="pod-chip">rqillp-lp-596bf8f888-4jx5b<span class="pod-count">1</span></span><span class="pod-chip">rqillp-lp-596bf8f888-w97dp<span class="pod-count">1</span></span></div>
+                    <div class="rca-block"><div class="rca-label">📊 Root Cause Analysis</div><div class="rca-text">LaunchDarkly uses Server-Sent Events for real-time flag updates. The SDK is reporting that the long-lived stream connection drops periodically and reconnects. Likely cause: network proxy/NAT idle timeout terminating connections, firewall connection-timeout, or transient regional network glitches.</div></div>
+                    
+                    <div class="impact-block"><div class="impact-label">💥 Impact</div><div class="impact-text">During each disconnection window the pod won&#x27;t receive real-time flag updates. Once reconnected, it gets the latest state. Brief windows of slightly stale flag values.</div></div>
+                    <div class="fix-block"><div class="fix-label">🔧 Recommended Fix</div><pre class="fix-text">1. Check NAT gateway TCP idle timeout (default 350s on AWS) — may need keepalive
+2. Verify firewall is not intercepting long-lived TCP connections
+3. If using a proxy, ensure SSE/HTTP-streaming is supported
+4. Consider switching SDK to polling mode if streaming continues to be unreliable</pre></div>
+                    <div class="investigate"><a target="_blank" style="font-size:12px;color:#2563eb;text-decoration:none;font-weight:600;" href="https://app.datadoghq.com/logs?query=service%3Arqillp-lp%20env%3Aeu-learning-prod%20%40msg%3A%2AReceived%2AI%2AO%2Aerror%2A&amp;from_ts=1796067775923&amp;to_ts=1796154175923">🔍 View matching logs in Datadog →</a></div>
+                </div>
+            </div></div>
+        </section>
+        <section class="category-section">
+            <h2 class="category-title">
                 <span class="cat-emoji">🔌</span>
                 AWS WebSocket
-                <span class="cat-stats">1 pattern • 286 events</span>
+                <span class="cat-stats">1 pattern • 276 events</span>
             </h2>
             <div class="cards-grid">
             <div class="card sev-medium">
@@ -224,12 +317,12 @@ footer code { background: rgba(255,255,255,0.1); padding: 1px 6px; border-radius
                         <span class="rec-badge rec-ongoing">🔴 Ongoing</span>
                         <h3 class="card-title">AWS WebSocket disconnect → reconnect loop</h3>
                     </div>
-                    <div class="card-count">286</div>
+                    <div class="card-count">276</div>
                 </div>
                 <div class="card-body">
                     <div class="pattern-row"><span class="meta-label">Pattern:</span><code class="pattern">Disconnected from AWS - attempting reconnect 1/10 in 5000ms</code></div>
-                    <div class="timestamps">🔴 <strong>Ongoing</strong> · last seen 2m ago · active 23h 53m <span style="color:#94a3b8;">(2026-11-29T12:04:45 → 2026-11-30T11:58:33 UTC)</span></div>
-                    <div class="pods-row"><span class="meta-label">Pods:</span><span class="pod-chip">rqillp-lp-9cbf87487-rbbhf<span class="pod-count">143</span></span><span class="pod-chip">rqillp-lp-9cbf87487-7j829<span class="pod-count">143</span></span></div>
+                    <div class="timestamps">🔴 <strong>Ongoing</strong> · last seen 2m ago · active 23h 57m <span style="color:#94a3b8;">(2026-11-30T19:42:36 → 2026-12-01T19:40:07 UTC)</span></div>
+                    <div class="pods-row"><span class="meta-label">Pods:</span><span class="pod-chip">rqillp-lp-9cbf87487-7j829<span class="pod-count">78</span></span><span class="pod-chip">rqillp-lp-596bf8f888-w97dp<span class="pod-count">63</span></span><span class="pod-chip">rqillp-lp-596bf8f888-4jx5b<span class="pod-count">63</span></span><span class="pod-chip">rqillp-lp-9cbf87487-td2c6<span class="pod-count">28</span></span><span class="pod-chip">rqillp-lp-9cbf87487-jnb7h<span class="pod-count">10</span></span><span class="pod-chip">rqillp-lp-9cbf87487-dc6g6<span class="pod-count">9</span></span></div>
                     <div class="rca-block"><div class="rca-label">📊 Root Cause Analysis</div><div class="rca-text">AWS WebSocket client repeatedly disconnects and reconnects. Most disconnections recover on the first retry (5000ms backoff). High volume suggests this is constant background churn — likely server-side termination (AWS API Gateway WebSocket idle timeout, NAT gateway TCP idle timeout, or ALB connection settings) that the client recovers from.</div></div>
                     
                     <div class="impact-block"><div class="impact-label">💥 Impact</div><div class="impact-text">During each ~5s reconnect window, any push messages from AWS are missed. Sustained loss of real-time updates impacts users watching live course state.</div></div>
@@ -237,7 +330,162 @@ footer code { background: rgba(255,255,255,0.1); padding: 1px 6px; border-radius
 2. Implement WebSocket-level keepalive pings to prevent idle timeout
 3. Add metrics tracking time-since-last-successful-message to detect silent drops
 4. Investigate if AWS API Gateway is in a degraded state during these intervals</pre></div>
-                    <div class="investigate"><a target="_blank" style="font-size:12px;color:#2563eb;text-decoration:none;font-weight:600;" href="https://app.datadoghq.com/logs?query=service%3Arqillp-lp%20env%3Aeu-learning-prod%20%40msg%3A%2ADisconnected%2Afrom%2AAWS%2A&amp;from_ts=1795953724345&amp;to_ts=1796040124345">🔍 View matching logs in Datadog →</a></div>
+                    <div class="investigate"><a target="_blank" style="font-size:12px;color:#2563eb;text-decoration:none;font-weight:600;" href="https://app.datadoghq.com/logs?query=service%3Arqillp-lp%20env%3Aeu-learning-prod%20%40msg%3A%2ADisconnected%2Afrom%2AAWS%2A&amp;from_ts=1796067775923&amp;to_ts=1796154175923">🔍 View matching logs in Datadog →</a></div>
+                </div>
+            </div></div>
+        </section>
+        <section class="category-section">
+            <h2 class="category-title">
+                <span class="cat-emoji">🔐</span>
+                Authentication
+                <span class="cat-stats">2 patterns • 9 events</span>
+            </h2>
+            <div class="cards-grid">
+            <div class="card sev-low">
+                <div class="card-header">
+                    <div class="card-title-row">
+                        <span class="sev-badge sev-low">LOW</span>
+                        <span class="rec-badge rec-settled">✅ Settled</span>
+                        <h3 class="card-title">Unauthorized</h3>
+                    </div>
+                    <div class="card-count">8</div>
+                </div>
+                <div class="card-body">
+                    <div class="pattern-row"><span class="meta-label">Pattern:</span><code class="pattern">Unauthorized</code></div>
+                    <div class="timestamps">✅ <strong>Settled</strong> · last seen 7h 19m ago · active 6h 54m <span style="color:#94a3b8;">(2026-12-01T05:27:51 → 2026-12-01T12:22:37 UTC)</span></div>
+                    <div class="pods-row"><span class="meta-label">Pods:</span><span class="pod-chip">rqillp-lp-9cbf87487-7j829<span class="pod-count">3</span></span><span class="pod-chip">rqillp-lp-596bf8f888-4jx5b<span class="pod-count">2</span></span><span class="pod-chip">rqillp-lp-596bf8f888-w97dp<span class="pod-count">2</span></span><span class="pod-chip">rqillp-lp-9cbf87487-f8hz4<span class="pod-count">1</span></span></div>
+                    <div class="rca-block"><div class="rca-label">📊 Root Cause Analysis</div><div class="rca-text">Generic &#x27;Unauthorized&#x27; responses returned to clients. Most are expected: expired tokens, missing auth headers, or invalid credentials hitting protected endpoints. Without correlated request paths, hard to tell if any subset is anomalous.</div></div>
+                    
+                    <div class="impact-block"><div class="impact-label">💥 Impact</div><div class="impact-text">Expected. Users with expired sessions get prompted to re-login. No action needed unless rate spikes anomalously.</div></div>
+                    <div class="fix-block"><div class="fix-label">🔧 Recommended Fix</div><pre class="fix-text">Not a bug. To improve observability: log the request URL alongside `Unauthorized` so you can distinguish normal expired-token cases from auth misconfiguration.</pre></div>
+                    <div class="investigate"><a target="_blank" style="font-size:12px;color:#2563eb;text-decoration:none;font-weight:600;" href="https://app.datadoghq.com/logs?query=service%3Arqillp-lp%20env%3Aeu-learning-prod%20%40msg%3A%2AUnauthorized%2A&amp;from_ts=1796067775924&amp;to_ts=1796154175924">🔍 View matching logs in Datadog →</a></div>
+                </div>
+            </div>
+            <div class="card sev-low">
+                <div class="card-header">
+                    <div class="card-title-row">
+                        <span class="sev-badge sev-low">LOW</span>
+                        <span class="rec-badge rec-settled">✅ Settled</span>
+                        <h3 class="card-title">Refresh token required / expired</h3>
+                    </div>
+                    <div class="card-count">1</div>
+                </div>
+                <div class="card-body">
+                    <div class="pattern-row"><span class="meta-label">Pattern:</span><code class="pattern">Refresh token is required</code></div>
+                    <div class="timestamps">✅ <strong>Settled</strong> · last seen 14h 14m ago <span style="color:#94a3b8;">(2026-12-01T05:27:50 → 2026-12-01T05:27:50 UTC)</span></div>
+                    <div class="pods-row"><span class="meta-label">Pods:</span><span class="pod-chip">rqillp-lp-9cbf87487-dc6g6<span class="pod-count">1</span></span></div>
+                    <div class="rca-block"><div class="rca-label">📊 Root Cause Analysis</div><div class="rca-text">Normal session-lifecycle response — when an access token expires, the client should send a refresh token; if it doesn&#x27;t or the refresh token itself expired, the app responds with these warnings.</div></div>
+                    
+                    <div class="impact-block"><div class="impact-label">💥 Impact</div><div class="impact-text">Expected. User is prompted to re-login.</div></div>
+                    <div class="fix-block"><div class="fix-label">🔧 Recommended Fix</div><pre class="fix-text">No fix needed. Could downgrade these from warn to info to reduce noise.</pre></div>
+                    <div class="investigate"><a target="_blank" style="font-size:12px;color:#2563eb;text-decoration:none;font-weight:600;" href="https://app.datadoghq.com/logs?query=service%3Arqillp-lp%20env%3Aeu-learning-prod%20%40msg%3A%2ARefresh%2Atoken%2Ais%2Arequired%2A&amp;from_ts=1796067775924&amp;to_ts=1796154175924">🔍 View matching logs in Datadog →</a></div>
+                </div>
+            </div></div>
+        </section>
+        <section class="category-section">
+            <h2 class="category-title">
+                <span class="cat-emoji">🏢</span>
+                External Service / Org Data
+                <span class="cat-stats">2 patterns • 2 events</span>
+            </h2>
+            <div class="cards-grid">
+            <div class="card sev-medium">
+                <div class="card-header">
+                    <div class="card-title-row">
+                        <span class="sev-badge sev-medium">MEDIUM</span>
+                        <span class="rec-badge rec-settled">✅ Settled</span>
+                        <h3 class="card-title">Organization not found (404)</h3>
+                    </div>
+                    <div class="card-count">1</div>
+                </div>
+                <div class="card-body">
+                    <div class="pattern-row"><span class="meta-label">Pattern:</span><code class="pattern">RQILLP-service GET /organizations/20002668/languages returned status 404: {&quot;message&quot;:&quot;Org [20002668] not found&quot;}</code></div>
+                    <div class="timestamps">✅ <strong>Settled</strong> · last seen 8h 59m ago <span style="color:#94a3b8;">(2026-12-01T10:42:24 → 2026-12-01T10:42:24 UTC)</span></div>
+                    <div class="pods-row"><span class="meta-label">Pods:</span><span class="pod-chip">rqillp-lp-596bf8f888-4jx5b<span class="pod-count">1</span></span></div>
+                    <div class="rca-block"><div class="rca-label">📊 Root Cause Analysis</div><div class="rca-text">Organization IDs returned 404 from RQILLP-service when fetching languages. The app handled gracefully by falling back to default languages, but the lookup itself failed. Possible causes: orgs deleted upstream but still referenced locally, data sync lag, or bad orgId being passed.</div></div>
+                    
+                    <div class="impact-block"><div class="impact-label">💥 Impact</div><div class="impact-text">Falls back to default language list. Users from those orgs may not see their org-specific languages. The companion &#x27;Vendor not matched&#x27; warnings suggest the entire org lookup chain fails — multiple downstream features may be impacted.</div></div>
+                    <div class="fix-block"><div class="fix-label">🔧 Recommended Fix</div><pre class="fix-text">1. Audit org references — sync with RQILLP to detect orgs that no longer exist
+2. Add metric for `org_lookup_404` and alert if rate increases
+3. Consider lazy-cleanup: when 404 received, mark the org reference as inactive locally to avoid repeat lookups</pre></div>
+                    <div class="investigate"><a target="_blank" style="font-size:12px;color:#2563eb;text-decoration:none;font-weight:600;" href="https://app.datadoghq.com/logs?query=service%3Arqillp-lp%20env%3Aeu-learning-prod%20%40msg%3A%2Alanguages%2Areturned%2Astatus%2A404%2A&amp;from_ts=1796067775924&amp;to_ts=1796154175924">🔍 View matching logs in Datadog →</a></div>
+                </div>
+            </div>
+            <div class="card sev-medium">
+                <div class="card-header">
+                    <div class="card-title-row">
+                        <span class="sev-badge sev-medium">MEDIUM</span>
+                        <span class="rec-badge rec-settled">✅ Settled</span>
+                        <h3 class="card-title">Failed to fetch languages — fallback used</h3>
+                    </div>
+                    <div class="card-count">1</div>
+                </div>
+                <div class="card-body">
+                    <div class="pattern-row"><span class="meta-label">Pattern:</span><code class="pattern">Failed to fetch languages for organization 20002668, returning fallback</code></div>
+                    <div class="timestamps">✅ <strong>Settled</strong> · last seen 8h 59m ago <span style="color:#94a3b8;">(2026-12-01T10:42:24 → 2026-12-01T10:42:24 UTC)</span></div>
+                    <div class="pods-row"><span class="meta-label">Pods:</span><span class="pod-chip">rqillp-lp-596bf8f888-4jx5b<span class="pod-count">1</span></span></div>
+                    <div class="rca-block"><div class="rca-label">📊 Root Cause Analysis</div><div class="rca-text">Same as Organization not found — controller-level log of the underlying 404. The app gracefully falls back to default languages.</div></div>
+                    
+                    <div class="impact-block"><div class="impact-label">💥 Impact</div><div class="impact-text">Same as above.</div></div>
+                    <div class="fix-block"><div class="fix-label">🔧 Recommended Fix</div><pre class="fix-text">Same as Organization not found.</pre></div>
+                    <div class="investigate"><a target="_blank" style="font-size:12px;color:#2563eb;text-decoration:none;font-weight:600;" href="https://app.datadoghq.com/logs?query=service%3Arqillp-lp%20env%3Aeu-learning-prod%20%40msg%3A%2AFailed%2Ato%2Afetch%2Alanguages%2A&amp;from_ts=1796067775924&amp;to_ts=1796154175924">🔍 View matching logs in Datadog →</a></div>
+                </div>
+            </div></div>
+        </section>
+        <section class="category-section">
+            <h2 class="category-title">
+                <span class="cat-emoji">⚙️</span>
+                Business Logic
+                <span class="cat-stats">1 pattern • 1 events</span>
+            </h2>
+            <div class="cards-grid">
+            <div class="card sev-low">
+                <div class="card-header">
+                    <div class="card-title-row">
+                        <span class="sev-badge sev-low">LOW</span>
+                        <span class="rec-badge rec-settled">✅ Settled</span>
+                        <h3 class="card-title">Vendor not matched</h3>
+                    </div>
+                    <div class="card-count">1</div>
+                </div>
+                <div class="card-body">
+                    <div class="pattern-row"><span class="meta-label">Pattern:</span><code class="pattern">Vendor not matched. vendorId=20002668, organizationsCount=0</code></div>
+                    <div class="timestamps">✅ <strong>Settled</strong> · last seen 8h 59m ago <span style="color:#94a3b8;">(2026-12-01T10:42:24 → 2026-12-01T10:42:24 UTC)</span></div>
+                    <div class="pods-row"><span class="meta-label">Pods:</span><span class="pod-chip">rqillp-lp-596bf8f888-4jx5b<span class="pod-count">1</span></span></div>
+                    <div class="rca-block"><div class="rca-label">📊 Root Cause Analysis</div><div class="rca-text">Same root cause as &#x27;Organization not found&#x27; — vendor lookup yielded 0 organizations because the org IDs don&#x27;t exist in RQILLP. Vendor lookup follows org lookup, so when org 404s, vendor count is 0.</div></div>
+                    
+                    <div class="impact-block"><div class="impact-label">💥 Impact</div><div class="impact-text">Vendor-specific features unavailable for these users.</div></div>
+                    <div class="fix-block"><div class="fix-label">🔧 Recommended Fix</div><pre class="fix-text">Resolves with the org-not-found fix above.</pre></div>
+                    <div class="investigate"><a target="_blank" style="font-size:12px;color:#2563eb;text-decoration:none;font-weight:600;" href="https://app.datadoghq.com/logs?query=service%3Arqillp-lp%20env%3Aeu-learning-prod%20%40msg%3A%2AVendor%2Anot%2Amatched%2A&amp;from_ts=1796067775924&amp;to_ts=1796154175924">🔍 View matching logs in Datadog →</a></div>
+                </div>
+            </div></div>
+        </section>
+        <section class="category-section">
+            <h2 class="category-title">
+                <span class="cat-emoji">🧩</span>
+                Application
+                <span class="cat-stats">1 pattern • 7 events</span>
+            </h2>
+            <div class="cards-grid">
+            <div class="card sev-medium">
+                <div class="card-header">
+                    <div class="card-title-row">
+                        <span class="sev-badge sev-medium">MEDIUM</span>
+                        <span class="rec-badge rec-settled">✅ Settled</span>
+                        <h3 class="card-title">Content-Type does not match Reply body</h3>
+                    </div>
+                    <div class="card-count">7</div>
+                </div>
+                <div class="card-body">
+                    <div class="pattern-row"><span class="meta-label">Pattern:</span><code class="pattern">Content-Type doesn&#x27;t match Reply body, you might need a custom ExceptionFilter for non-JSON responses</code></div>
+                    <div class="timestamps">✅ <strong>Settled</strong> · last seen 8h 58m ago · active 1h 46m <span style="color:#94a3b8;">(2026-12-01T08:57:34 → 2026-12-01T10:44:10 UTC)</span></div>
+                    <div class="pods-row"><span class="meta-label">Pods:</span><span class="pod-chip">rqillp-lp-596bf8f888-4jx5b<span class="pod-count">5</span></span><span class="pod-chip">rqillp-lp-596bf8f888-w97dp<span class="pod-count">2</span></span></div>
+                    <div class="rca-block"><div class="rca-label">📊 Root Cause Analysis</div><div class="rca-text">Fastify/NestJS is warning that a response Content-Type header does not match the serialized body — typically a handler returning a non-JSON body (string, stream, or error page) on a route declared as JSON without a custom ExceptionFilter. Often a downstream effect of an error path (e.g. a 503 or HTML error body) being returned through a JSON route.</div></div>
+                    
+                    <div class="impact-block"><div class="impact-label">💥 Impact</div><div class="impact-text">The response may be mis-serialized or rejected by clients expecting JSON. Frequently coincident with the DB/503 errors above — error responses leaving via the JSON path.</div></div>
+                    <div class="fix-block"><div class="fix-label">🔧 Recommended Fix</div><pre class="fix-text">1. Add a custom ExceptionFilter for non-JSON responses, or ensure error handlers always return JSON
+2. If these spike alongside the DB 503s, they clear when the database issue is fixed.</pre></div>
+                    <div class="investigate"><a target="_blank" style="font-size:12px;color:#2563eb;text-decoration:none;font-weight:600;" href="https://app.datadoghq.com/logs?query=service%3Arqillp-lp%20env%3Aeu-learning-prod%20%40msg%3A%2AContent%2AType%2Adoesn%2At%2Amatch%2AReply%2Abody%2A&amp;from_ts=1796067775924&amp;to_ts=1796154175924">🔍 View matching logs in Datadog →</a></div>
                 </div>
             </div></div>
         </section>
@@ -245,55 +493,114 @@ footer code { background: rgba(255,255,255,0.1); padding: 1px 6px; border-radius
             <h2 class="category-title">
                 <span class="cat-emoji">❓</span>
                 Other / Uncategorized
-                <span class="cat-stats">2 patterns • 4 events</span>
+                <span class="cat-stats">4 patterns • 24 events</span>
             </h2>
             <div class="cards-grid">
             <div class="card sev-medium">
                 <div class="card-header">
                     <div class="card-title-row">
                         <span class="sev-badge sev-medium">MEDIUM</span>
-                        <span class="rec-badge rec-ongoing">🔴 Ongoing</span>
-                        <h3 class="card-title">Bad Request Exception</h3>
+                        <span class="rec-badge rec-settled">✅ Settled</span>
+                        <h3 class="card-title">snsTopicArn is not configured. All SNS publish calls will fail until this enviro</h3>
                     </div>
-                    <div class="card-count">2</div>
+                    <div class="card-count">12</div>
                 </div>
                 <div class="card-body">
-                    <div class="pattern-row"><span class="meta-label">Pattern:</span><code class="pattern">Bad Request Exception</code></div>
-                    <div class="timestamps">🔴 <strong>Ongoing</strong> · last seen 6m ago · active 11h 59m <span style="color:#94a3b8;">(2026-11-29T23:55:01 → 2026-11-30T11:55:01 UTC)</span></div>
-                    <div class="pods-row"><span class="meta-label">Pods:</span><span class="pod-chip">rqillp-lp-9cbf87487-rbbhf<span class="pod-count">1</span></span><span class="pod-chip">rqillp-lp-9cbf87487-7j829<span class="pod-count">1</span></span></div>
+                    <div class="pattern-row"><span class="meta-label">Pattern:</span><code class="pattern">snsTopicArn is not configured. All SNS publish calls will fail until this environment variable is set.</code></div>
+                    <div class="timestamps">✅ <strong>Settled</strong> · last seen 10h 53m ago · active 8h 31m <span style="color:#94a3b8;">(2026-12-01T00:17:30 → 2026-12-01T08:49:02 UTC)</span></div>
+                    <div class="pods-row"><span class="meta-label">Pods:</span><span class="pod-chip">rqillp-lp-596bf8f888-w97dp<span class="pod-count">1</span></span><span class="pod-chip">rqillp-lp-596bf8f888-4jx5b<span class="pod-count">1</span></span><span class="pod-chip">rqillp-lp-9cbf87487-f8hz4<span class="pod-count">1</span></span><span class="pod-chip">rqillp-lp-9cbf87487-6xt5h<span class="pod-count">1</span></span><span class="pod-chip">rqillp-lp-9cbf87487-bdqnk<span class="pod-count">1</span></span><span class="pod-chip">rqillp-lp-9cbf87487-dc6g6<span class="pod-count">1</span></span></div>
                     <div class="rca-block"><div class="rca-label">📊 Root Cause Analysis</div><div class="rca-text">Error/warn-level log with no failing (5xx) request behind it — likely handled / business logic. Add a CATALOG entry to classify it.</div></div>
                     
                     <div class="impact-block"><div class="impact-label">💥 Impact</div><div class="impact-text">Likely none (request did not 5xx).</div></div>
                     <div class="fix-block"><div class="fix-label">🔧 Recommended Fix</div><pre class="fix-text">Add this pattern to CATALOG in generate-dashboard.py.</pre></div>
-                    <div class="investigate"><a target="_blank" style="font-size:12px;color:#2563eb;text-decoration:none;font-weight:600;" href="https://app.datadoghq.com/logs?query=service%3Arqillp-lp%20env%3Aeu-learning-prod%20%40msg%3A%2ABad%2ARequest%2AException%2A&amp;from_ts=1795953724346&amp;to_ts=1796040124346">🔍 View matching logs in Datadog →</a></div>
+                    <div class="investigate"><a target="_blank" style="font-size:12px;color:#2563eb;text-decoration:none;font-weight:600;" href="https://app.datadoghq.com/logs?query=service%3Arqillp-lp%20env%3Aeu-learning-prod%20%40msg%3A%2AsnsTopicArn%2Ais%2Anot%2Aconfigured%2AAll%2ASNS%2Apublish%2Acalls%2Awill%2Afail%2Auntil%2Athis%2A&amp;from_ts=1796067775924&amp;to_ts=1796154175924">🔍 View matching logs in Datadog →</a></div>
+                </div>
+            </div>
+            <div class="card sev-high">
+                <div class="card-header">
+                    <div class="card-title-row">
+                        <span class="sev-badge sev-high">HIGH</span>
+                        <span class="rec-badge rec-settled">✅ Settled</span>
+                        <h3 class="card-title">Cannot read properties of undefined (reading &#x27;id&#x27;)</h3>
+                    </div>
+                    <div class="card-count">7</div>
+                </div>
+                <div class="card-body">
+                    <div class="pattern-row"><span class="meta-label">Pattern:</span><code class="pattern">Cannot read properties of undefined (reading &#x27;id&#x27;)</code></div>
+                    <div class="timestamps">✅ <strong>Settled</strong> · last seen 8h 58m ago · active 1h 46m <span style="color:#94a3b8;">(2026-12-01T08:57:34 → 2026-12-01T10:44:10 UTC)</span></div>
+                    <div class="pods-row"><span class="meta-label">Pods:</span><span class="pod-chip">rqillp-lp-596bf8f888-4jx5b<span class="pod-count">5</span></span><span class="pod-chip">rqillp-lp-596bf8f888-w97dp<span class="pod-count">2</span></span></div>
+                    <div class="rca-block"><div class="rca-label">📊 Root Cause Analysis</div><div class="rca-text">A request failed with 500 — needs attention.</div></div>
+                    
+                    <div class="impact-block"><div class="impact-label">💥 Impact</div><div class="impact-text">Unknown — investigate.</div></div>
+                    <div class="fix-block"><div class="fix-label">🔧 Recommended Fix</div><pre class="fix-text">Add this pattern to CATALOG in generate-dashboard.py.</pre></div>
+                    <div class="investigate"><a target="_blank" style="font-size:12px;color:#2563eb;text-decoration:none;font-weight:600;" href="https://app.datadoghq.com/logs?query=service%3Arqillp-lp%20env%3Aeu-learning-prod%20%40msg%3A%2ACannot%2Aread%2Aproperties%2Aof%2Aundefined%2Areading%2Aid%2A&amp;from_ts=1796067775924&amp;to_ts=1796154175924">🔍 View matching logs in Datadog →</a></div>
                 </div>
             </div>
             <div class="card sev-medium">
                 <div class="card-header">
                     <div class="card-title-row">
                         <span class="sev-badge sev-medium">MEDIUM</span>
-                        <span class="rec-badge rec-tapering">🟠 Tapering</span>
-                        <h3 class="card-title">Cannot GET /lp-api/api/v1/licenses/licenseId/lis?</h3>
+                        <span class="rec-badge rec-settled">✅ Settled</span>
+                        <h3 class="card-title">SNS feature flag is disabled. Skipping publish of license status event: LICENSE_</h3>
                     </div>
-                    <div class="card-count">2</div>
+                    <div class="card-count">3</div>
                 </div>
                 <div class="card-body">
-                    <div class="pattern-row"><span class="meta-label">Pattern:</span><code class="pattern">Cannot GET /lp-api/api/v1/licenses/licenseId/lis?</code></div>
-                    <div class="timestamps">🟠 <strong>Tapering</strong> · last seen 1h 21m ago · active 6h 18m <span style="color:#94a3b8;">(2026-11-30T04:21:33 → 2026-11-30T10:40:14 UTC)</span></div>
-                    <div class="pods-row"><span class="meta-label">Pods:</span><span class="pod-chip">rqillp-lp-9cbf87487-7j829<span class="pod-count">1</span></span><span class="pod-chip">rqillp-lp-9cbf87487-rbbhf<span class="pod-count">1</span></span></div>
+                    <div class="pattern-row"><span class="meta-label">Pattern:</span><code class="pattern">SNS feature flag is disabled. Skipping publish of license status event: LICENSE_CREATED for licenseId=00367f36-ca7f-4893-8717-bff9f5eb9140</code></div>
+                    <div class="timestamps">✅ <strong>Settled</strong> · last seen 10h 27m ago · active 3h 37m <span style="color:#94a3b8;">(2026-12-01T05:37:03 → 2026-12-01T09:14:46 UTC)</span></div>
+                    <div class="pods-row"><span class="meta-label">Pods:</span><span class="pod-chip">rqillp-lp-9cbf87487-dc6g6<span class="pod-count">2</span></span><span class="pod-chip">rqillp-lp-596bf8f888-w97dp<span class="pod-count">1</span></span></div>
                     <div class="rca-block"><div class="rca-label">📊 Root Cause Analysis</div><div class="rca-text">Error/warn-level log with no failing (5xx) request behind it — likely handled / business logic. Add a CATALOG entry to classify it.</div></div>
                     
                     <div class="impact-block"><div class="impact-label">💥 Impact</div><div class="impact-text">Likely none (request did not 5xx).</div></div>
                     <div class="fix-block"><div class="fix-label">🔧 Recommended Fix</div><pre class="fix-text">Add this pattern to CATALOG in generate-dashboard.py.</pre></div>
-                    <div class="investigate"><a target="_blank" style="font-size:12px;color:#2563eb;text-decoration:none;font-weight:600;" href="https://app.datadoghq.com/logs?query=service%3Arqillp-lp%20env%3Aeu-learning-prod%20%40msg%3A%2ACannot%2AGET%2Alp%2Aapi%2Aapi%2Av1%2Alicenses%2AlicenseId%2Alis%2A&amp;from_ts=1795953724346&amp;to_ts=1796040124346">🔍 View matching logs in Datadog →</a></div>
+                    <div class="investigate"><a target="_blank" style="font-size:12px;color:#2563eb;text-decoration:none;font-weight:600;" href="https://app.datadoghq.com/logs?query=service%3Arqillp-lp%20env%3Aeu-learning-prod%20%40msg%3A%2ASNS%2Afeature%2Aflag%2Ais%2Adisabled%2ASkipping%2Apublish%2Aof%2Alicense%2Astatus%2Aevent%2ALICENSE%2A&amp;from_ts=1796067775924&amp;to_ts=1796154175924">🔍 View matching logs in Datadog →</a></div>
+                </div>
+            </div>
+            <div class="card sev-medium">
+                <div class="card-header">
+                    <div class="card-title-row">
+                        <span class="sev-badge sev-medium">MEDIUM</span>
+                        <span class="rec-badge rec-settled">✅ Settled</span>
+                        <h3 class="card-title">Bad Request Exception</h3>
+                    </div>
+                    <div class="card-count">2</div>
+                </div>
+                <div class="card-body">
+                    <div class="pattern-row"><span class="meta-label">Pattern:</span><code class="pattern">Bad Request Exception</code></div>
+                    <div class="timestamps">✅ <strong>Settled</strong> · last seen 7h 47m ago · active 12h <span style="color:#94a3b8;">(2026-11-30T23:55:01 → 2026-12-01T11:55:01 UTC)</span></div>
+                    <div class="pods-row"><span class="meta-label">Pods:</span><span class="pod-chip">rqillp-lp-596bf8f888-w97dp<span class="pod-count">1</span></span><span class="pod-chip">rqillp-lp-9cbf87487-td2c6<span class="pod-count">1</span></span></div>
+                    <div class="rca-block"><div class="rca-label">📊 Root Cause Analysis</div><div class="rca-text">Error/warn-level log with no failing (5xx) request behind it — likely handled / business logic. Add a CATALOG entry to classify it.</div></div>
+                    
+                    <div class="impact-block"><div class="impact-label">💥 Impact</div><div class="impact-text">Likely none (request did not 5xx).</div></div>
+                    <div class="fix-block"><div class="fix-label">🔧 Recommended Fix</div><pre class="fix-text">Add this pattern to CATALOG in generate-dashboard.py.</pre></div>
+                    <div class="investigate"><a target="_blank" style="font-size:12px;color:#2563eb;text-decoration:none;font-weight:600;" href="https://app.datadoghq.com/logs?query=service%3Arqillp-lp%20env%3Aeu-learning-prod%20%40msg%3A%2ABad%2ARequest%2AException%2A&amp;from_ts=1796067775924&amp;to_ts=1796154175924">🔍 View matching logs in Datadog →</a></div>
                 </div>
             </div></div>
         </section>
 </div>
-<div id="tab-frontend" class="tab-pane"><section class="category-section"><p style="color:#64748b;font-style:italic;">No RUM frontend errors found in this window.</p></section></div>
+<div id="tab-frontend" class="tab-pane">
+    <div class="stats-grid">
+        <div class="stat-card high"><div class="stat-value">2</div><div class="stat-label">Frontend errors</div></div>
+        <div class="stat-card"><div class="stat-value">1</div><div class="stat-label">Distinct messages</div></div>
+        <div class="stat-card"><div class="stat-value">2</div><div class="stat-label">Console-source</div></div>
+        <div class="stat-card"><div class="stat-value">1</div><div class="stat-label">Pages with errors (top)</div></div>
+    </div>
+    <div class="sev-summary">
+        <h3>Error sources</h3>
+        <div class="pods-row"><span class="pod-chip">console<span class="pod-count">2</span></span></div>
+    </div>
+    <section class="slow-apis-section">
+        <h2 class="section-title">🌐 Top frontend errors <span class="section-stats">RUM · prod-eulaerdallearning · grouped by message</span></h2>
+        <div class="table-wrap">
+            <table class="slow-table">
+                <thead><tr><th>Error message</th><th>Source</th><th class="num">Count</th><th>Sample page</th></tr></thead>
+                <tbody><tr><td><code>Failed to fetch announcements: {</code></td><td>console</td><td class="num">2</td><td><a href="https://eu.learning.laerdal.com/lp" target="_blank">https://eu.learning.laerdal.com/lp</a></td></tr></tbody>
+            </table>
+        </div>
+    </section></div>
 <footer>
 <p>Generated from Datadog Logs API for <code>service:rqillp-lp env:eu-learning-prod</code> over the last 1d.</p>
-<p style="margin-top:8px;">290 events across 3 patterns • 2 pods affected</p>
+<p style="margin-top:8px;">321 events across 12 patterns • 14 pods affected</p>
 </footer>
 </div>
 <script>
